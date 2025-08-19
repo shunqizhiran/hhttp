@@ -1,0 +1,7 @@
+1、从服务器上拉取web 项目
+2、在docekr 上拉去nginx 镜像  	
+3、将项目放在./static 文件夹下
+4、编写Dockerfile 
+5、编写docker-compose.yml
+6、启动项目
+	
